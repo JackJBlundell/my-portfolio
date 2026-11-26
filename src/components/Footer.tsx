@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { services } from '../data/services';
 import { GIVEAWAY_NAME, GIVEAWAY_PATH } from '../data/giveaway';
 import { EO_NAME, EO_PATH } from '../data/eagleonly';
+import { AI_SERVICES_PATH } from '../data/aiServices';
 import Logo from './Logo';
 
 const Footer: React.FC = () => {
@@ -47,6 +48,7 @@ const Footer: React.FC = () => {
           <div>
             <h4 className="footer-heading">Resources</h4>
             <ul className="footer-links">
+              <li><Link to={AI_SERVICES_PATH}>AI Services</Link></li>
               <li><Link to="/services">All Services</Link></li>
               <li><Link to="/app-development-cardiff">App Developers Cardiff</Link></li>
               <li><Link to="/services/mobile-app-development">iOS &amp; Android Apps</Link></li>

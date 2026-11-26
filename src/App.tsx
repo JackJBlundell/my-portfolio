@@ -21,11 +21,16 @@ import BlogDetail from './pages/BlogDetail';
 import ContactPage from './pages/ContactPage';
 import AppDevelopmentCardiff from './pages/AppDevelopmentCardiff';
 import GiveawayPage from './pages/GiveawayPage';
+import AiServicesPage from './pages/AiServicesPage';
 import EagleOnlyPage from './pages/eagleonly/EagleOnlyPage';
 import EagleOnlyFeatures from './pages/eagleonly/EagleOnlyFeatures';
 import EagleOnlyOpenTee from './pages/eagleonly/EagleOnlyOpenTee';
 import EagleOnlyPricing from './pages/eagleonly/EagleOnlyPricing';
 import EagleOnlySwitching from './pages/eagleonly/EagleOnlySwitching';
+import IrlStatsPrivacy from './pages/irlstats/IrlStatsPrivacy';
+import IrlStatsDelete from './pages/irlstats/IrlStatsDelete';
+import { AI_SERVICES_PATH } from './data/aiServices';
+import { IRL_STATS_DELETE_PATH, IRL_STATS_PATHS, IRL_STATS_PRIVACY_PATH } from './data/irlstats';
 import Footer from './components/Footer';
 import Logo from './components/Logo';
 import { scrollToHash } from './utils/scrollToSection';
@@ -121,11 +126,13 @@ function AppContent() {
 
   // EagleOnly has its own branded navbar (in EagleOnlyLayout), with a link back to the main site
   const isEagleOnly = location.pathname === '/eagleonly' || location.pathname.startsWith('/eagleonly/');
+  // IRL Stats pages stand alone, in the app's own branding, without the site's navbar or footer
+  const isStandalone = IRL_STATS_PATHS.includes(location.pathname);
 
   return (
     <div className={`App ${isNavHidden ? 'nav-hidden' : ''}`}>
       {/* Navigation */}
-      {!isEagleOnly && (
+      {!isEagleOnly && !isStandalone && (
         <nav className={`navbar ${isScrolled ? 'scrolled' : ''} ${isNavHidden ? 'hidden' : ''}`}>
           <div className="navbar-container">
             <Link to="/" className="logo">
@@ -133,6 +140,10 @@ function AppContent() {
             </Link>
 
             <div className={`nav-links ${mobileMenuOpen ? 'open' : ''}`}>
+              <Link to={AI_SERVICES_PATH} className="nav-link nav-link-new">
+                AI Services
+                <span className="nav-new-dot" aria-hidden="true" />
+              </Link>
               <Link to="/services" className="nav-link">Services</Link>
               <Link to="/projects" className="nav-link">Projects</Link>
               <Link to="/articles" className="nav-link">Articles</Link>
@@ -179,18 +190,22 @@ function AppContent() {
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/app-development-cardiff" element={<AppDevelopmentCardiff />} />
         <Route path="/giveaway" element={<GiveawayPage />} />
+        <Route path={AI_SERVICES_PATH} element={<AiServicesPage />} />
         {/* EagleOnly, our own platform for golf clubs */}
         <Route path="/eagleonly" element={<EagleOnlyPage />} />
         <Route path="/eagleonly/features" element={<EagleOnlyFeatures />} />
         <Route path="/eagleonly/opentee" element={<EagleOnlyOpenTee />} />
         <Route path="/eagleonly/pricing" element={<EagleOnlyPricing />} />
         <Route path="/eagleonly/switching" element={<EagleOnlySwitching />} />
+        {/* IRL Stats app: privacy policy and web account deletion (linked from the store listings) */}
+        <Route path={IRL_STATS_PRIVACY_PATH} element={<IrlStatsPrivacy />} />
+        <Route path={IRL_STATS_DELETE_PATH} element={<IrlStatsDelete />} />
       </Routes>
 
-      <Footer />
+      {!isStandalone && <Footer />}
 
       {/* Scroll to Top */}
-      {isScrolled && (
+      {isScrolled && !isStandalone && (
         <button
           className="scroll-to-top"
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}

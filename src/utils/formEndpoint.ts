@@ -10,3 +10,9 @@ export const CONTACT_FORM_URL =
 export const GIVEAWAY_FORM_URL =
   process.env.REACT_APP_GIVEAWAY_FORM_URL ||
   'https://6iwdkjnunq3ai65lqrujmfuzfa0nfhmo.lambda-url.us-west-2.on.aws/';
+
+// IRL Stats account-deletion requests (backend/irlstats-delete): its own Lambda and Function URL, so it can't
+// affect the forms above. Paste the Function URL below once the function exists, or set
+// REACT_APP_IRL_STATS_DELETE_FORM_URL in the Amplify environment. Until then the page shows an error with
+// the contact email instead of sending.
+export const IRL_STATS_DELETE_FORM_URL = process.env.REACT_APP_IRL_STATS_DELETE_FORM_URL || '';

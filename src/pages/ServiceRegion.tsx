@@ -126,7 +126,7 @@ const ServiceRegion: React.FC = () => {
       <section className="cta-section">
         <h2>Looking for {service.name} in {region.name}?</h2>
         <p>
-          Contact us today for a free consultation and transparent quote.
+          Tell us about your project for a free, transparent quote.
           We typically respond within 24 hours.
         </p>
         <Link to="/contact" className="btn btn-primary btn-lg">

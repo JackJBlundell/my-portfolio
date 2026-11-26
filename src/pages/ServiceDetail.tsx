@@ -2,6 +2,7 @@ import React from 'react';
 import { useParams, Link, Navigate } from 'react-router-dom';
 import { Check, ArrowRight } from 'lucide-react';
 import { getServiceBySlug, services } from '../data/services';
+import { AI_CONSULTATION_CONTACT_PATH, AI_CONSULTATION_PRICE, AI_SERVICES_PATH } from '../data/aiServices';
 import SEO from '../components/SEO';
 import { absoluteUrl, breadcrumbList, ORGANIZATION_ID } from '../utils/seo';
 
@@ -53,6 +54,15 @@ const ServiceDetail: React.FC = () => {
       </div>
 
       <div className="service-detail">
+        {/* The AI Services page is the main landing page for AI automation; point visitors there */}
+        {service.slug === 'ai-machine-learning' && (
+          <p className="giveaway-note">
+            <span className="ai-new-badge">New</span> Looking to automate tasks in your business?
+            See our <Link to={AI_SERVICES_PATH}>AI Services</Link> or{' '}
+            <Link to={AI_CONSULTATION_CONTACT_PATH}>book an AI consultation ({AI_CONSULTATION_PRICE})</Link>.
+          </p>
+        )}
+
         <div className="service-detail-content">
           {service.longDescription.split('\n\n').map((p, i) => (
             <p key={i}>{p}</p>

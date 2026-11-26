@@ -1,0 +1,227 @@
+/* IRL Stats standalone pages: the app's own dark brand, independent of the site theme. */
+.irl {
+  --irl-bg: #141216;
+  --irl-card: #1e1b21;
+  --irl-border: #2c2830;
+  --irl-text: #f2eff0;
+  --irl-text-2: #c9c3cb;
+  --irl-muted: #8f8893;
+  --irl-strength: #e8a7b3;
+  --irl-cardio: #8dd6b4;
+  --irl-focus: #ae97e8;
+
+  min-height: 100vh;
+  background: var(--irl-bg);
+  color: var(--irl-text-2);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.irl-header {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 56px 20px 32px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px 24px;
+  border-bottom: 1px solid var(--irl-border);
+}
+
+.irl-logo {
+  width: 88px;
+  height: 88px;
+  border-radius: 20px;
+  box-shadow: 0 0 0 1px var(--irl-border);
+}
+
+.irl-app-name {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--irl-muted);
+}
+
+.irl h1 {
+  margin: 2px 0 4px;
+  font-size: clamp(30px, 6vw, 40px);
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--irl-text);
+}
+
+.irl-updated {
+  margin: 0;
+  font-size: 14px;
+  color: var(--irl-muted);
+}
+
+.irl-bars {
+  flex-basis: 100%;
+  display: flex;
+  gap: 8px;
+}
+
+.irl-bar {
+  height: 6px;
+  width: 48px;
+  border-radius: 3px;
+}
+.irl-bar.strength { background: var(--irl-strength); }
+.irl-bar.cardio { background: var(--irl-cardio); }
+.irl-bar.focus { background: var(--irl-focus); }
+
+.irl-body {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 32px 20px 56px;
+}
+
+.irl h2 {
+  margin: 44px 0 12px;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--irl-text);
+  scroll-margin-top: 24px;
+}
+
+.irl h3 {
+  margin: 28px 0 8px;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--irl-text);
+}
+
+.irl p { margin: 0 0 14px; }
+.irl ul { margin: 0 0 14px; padding-left: 22px; }
+.irl li { margin-bottom: 8px; }
+.irl strong { color: var(--irl-text); font-weight: 600; }
+
+.irl a {
+  color: var(--irl-cardio);
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+
+.irl-summary {
+  margin: 28px 0 8px;
+  padding: 20px 22px 8px;
+  background: var(--irl-card);
+  border: 1px solid var(--irl-border);
+  border-left: 4px solid var(--irl-focus);
+  border-radius: 12px;
+}
+.irl-summary h2 { margin-top: 0; }
+
+.irl-table-wrap {
+  margin: 0 0 16px;
+  overflow-x: auto;
+  border: 1px solid var(--irl-border);
+  border-radius: 10px;
+}
+
+.irl table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.irl th,
+.irl td {
+  padding: 10px 14px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--irl-border);
+}
+
+.irl th {
+  background: var(--irl-card);
+  color: var(--irl-text);
+  font-weight: 600;
+}
+
+.irl tr:last-child td { border-bottom: none; }
+
+.irl-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 24px 20px 40px;
+  border-top: 1px solid var(--irl-border);
+  font-size: 14px;
+  color: var(--irl-muted);
+}
+
+.irl-footer img { border-radius: 7px; }
+.irl-footer .irl-maker { color: var(--irl-text-2); }
+
+@media (max-width: 520px) {
+  .irl-header { padding-top: 36px; }
+  .irl-logo { width: 72px; height: 72px; border-radius: 16px; }
+  .irl th, .irl td { padding: 8px 10px; }
+}
+
+/* ---------- Deletion request form ---------- */
+.irl-tip { border-left-color: var(--irl-cardio); }
+
+.irl-card {
+  margin: 28px 0 20px;
+  padding: 24px 22px;
+  background: var(--irl-card);
+  border: 1px solid var(--irl-border);
+  border-radius: 12px;
+}
+.irl-card h2 { margin-top: 0; }
+
+.irl-muted { color: var(--irl-muted); }
+.irl-small { font-size: 14px; }
+
+.irl-label {
+  display: block;
+  margin: 22px 0 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--irl-text);
+}
+
+.irl-input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 13px 14px;
+  font: inherit;
+  font-size: 16px; /* 16px stops iOS zooming in on focus */
+  color: var(--irl-text);
+  background: var(--irl-bg);
+  border: 1px solid var(--irl-border);
+  border-radius: 8px;
+}
+.irl-input::placeholder { color: var(--irl-muted); }
+.irl-input:focus {
+  outline: none;
+  border-color: var(--irl-focus);
+  box-shadow: 0 0 0 3px rgba(174, 151, 232, 0.25);
+}
+
+.irl-button {
+  width: 100%;
+  margin-top: 16px;
+  padding: 14px 18px;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--irl-bg);
+  background: var(--irl-strength);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.irl-button:hover { filter: brightness(1.05); }
+.irl-button:focus-visible { outline: 3px solid var(--irl-focus); outline-offset: 2px; }
+.irl-button:disabled { opacity: 0.6; cursor: default; }
+
+.irl-error { margin: 14px 0 0; color: var(--irl-strength); font-size: 14px; }

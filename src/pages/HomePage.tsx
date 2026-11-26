@@ -9,6 +9,13 @@ import {
   PRIZE_VALUE,
   isGiveawayOpen,
 } from '../data/giveaway';
+import {
+  AI_CONSULTATION_CONTACT_PATH,
+  AI_CONSULTATION_PRICE,
+  AI_SAVING_LABEL,
+  AI_SERVICES_PATH,
+  HOURS_SAVED_PER_WEEK,
+} from '../data/aiServices';
 import projectsData from '../data/projects.json';
 import SEO from '../components/SEO';
 import ProjectShowcase from '../components/ProjectShowcase';
@@ -97,6 +104,33 @@ const HomePage: React.FC = () => {
                 <strong>{latestProject.name}</strong>
                 <ArrowRight size={16} />
               </span>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* New AI Services */}
+      <section className="ai-banner">
+        <div className="ai-banner-inner">
+          <div>
+            <span className="giveaway-eyebrow">
+              <span className="ai-new-badge">New</span> AI Services
+            </span>
+            <h2>Custom AI That Does the Busywork</h2>
+            <p>
+              We build AI that automates the repetitive tasks in your business, from email and
+              data entry to quotes, scheduling and reporting. We estimate basic automation saves a
+              typical small business <strong>{AI_SAVING_LABEL} a year</strong>, or{' '}
+              {HOURS_SAVED_PER_WEEK} hours of admin every week. Our {AI_CONSULTATION_PRICE}{' '}
+              consultation documents exactly where your business can save.
+            </p>
+          </div>
+          <div className="ai-banner-actions">
+            <Link to={AI_SERVICES_PATH} className="btn btn-primary btn-lg">
+              See What We Build <ArrowRight size={16} />
+            </Link>
+            <Link to={AI_CONSULTATION_CONTACT_PATH} className="btn btn-outline btn-lg">
+              Book a Consultation · {AI_CONSULTATION_PRICE}
             </Link>
           </div>
         </div>

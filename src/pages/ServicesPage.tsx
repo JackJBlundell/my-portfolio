@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Code, Globe, Smartphone, Brain, Cloud, Palette, ArrowRight } from 'lucide-react';
 import { services } from '../data/services';
+import { AI_CONSULTATION_PRICE, AI_SAVING_LABEL, AI_SERVICES_PATH } from '../data/aiServices';
 import SEO from '../components/SEO';
 
 const iconMap: Record<string, React.FC<{ size?: number }>> = {
@@ -27,6 +28,22 @@ const ServicesPage: React.FC = () => {
 
       <div className="section">
         <div className="services-list">
+          <Link to={AI_SERVICES_PATH} className="service-list-card service-list-card-featured">
+            <div className="service-card-icon">
+              <Brain size={24} />
+            </div>
+            <div className="service-list-info">
+              <h3>
+                <span className="ai-new-badge">New</span> AI Services
+              </h3>
+              <p>
+                Custom AI that automates the repetitive tasks in your business. We estimate basic
+                automation saves a typical small business {AI_SAVING_LABEL} a year. Consultations
+                are {AI_CONSULTATION_PRICE}.
+              </p>
+            </div>
+            <ArrowRight size={20} style={{ color: 'var(--color-text-muted)' }} />
+          </Link>
           {services.map((service) => {
             const Icon = iconMap[service.icon] || Code;
             return (
