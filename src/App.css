@@ -2891,3 +2891,81 @@
   border-color: var(--color-accent-border);
   background: var(--color-accent-soft);
 }
+
+/* AI we have built: product cards linking to case studies */
+.ai-projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.ai-project-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  color: inherit;
+  text-decoration: none;
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ai-project-card:hover {
+  color: inherit;
+  border-color: var(--color-accent);
+  box-shadow: var(--shadow-md);
+}
+
+.ai-project-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: var(--color-surface);
+}
+
+.ai-project-body {
+  padding: 1.25rem 1.5rem 1.5rem;
+}
+
+.ai-project-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-accent-text);
+}
+
+.ai-project-body h3 {
+  font-size: 1.125rem;
+  color: var(--color-text);
+  margin: 0.25rem 0 0.5rem;
+}
+
+.ai-project-body p {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--color-text-secondary);
+  margin-bottom: 0.75rem;
+}
+
+.project-ai-callout {
+  max-width: 1200px;
+  margin: 0 auto 2rem;
+  padding: 1.25rem 1.5rem;
+  background: var(--color-accent-soft);
+  border: 1px solid var(--color-accent-border);
+  border-radius: var(--radius-lg);
+  color: var(--color-text-secondary);
+}
+
+@media (max-width: 768px) {
+  .ai-projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-ai-callout {
+    margin: 0 1rem 2rem;
+  }
+}

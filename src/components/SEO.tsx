@@ -19,7 +19,7 @@ interface SEOProps {
 
 const DEFAULT_TITLE = 'Software Development Company UK | Blundell Technologies';
 const DEFAULT_DESCRIPTION =
-  'Cardiff-based software development company building custom software, web applications and iOS & Android apps for businesses across the UK.';
+  'Cardiff-based software development company building custom software, web applications, iOS & Android apps and AI automation for businesses across the UK.';
 const DEFAULT_IMAGE = '/og-image.jpg';
 
 const SEO: React.FC<SEOProps> = ({

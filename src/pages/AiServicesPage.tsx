@@ -2,10 +2,12 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Check } from 'lucide-react';
 import SEO from '../components/SEO';
+import AiProjects from '../components/AiProjects';
 import { scrollToSection } from '../utils/scrollToSection';
 import { absoluteUrl, breadcrumbList, ORGANIZATION_ID } from '../utils/seo';
 import {
   AI_CAPABILITIES,
+  AI_CARDIFF_PATH,
   AI_CONSULTATION_CONTACT_PATH,
   AI_CONSULTATION_INCLUDES,
   AI_CONSULTATION_AMOUNT,
@@ -35,7 +37,7 @@ const AiServicesPage: React.FC = () => {
   return (
     <>
       <SEO
-        title="AI Automation Services for UK Businesses"
+        title="AI Automation & AI Consultancy for UK Businesses"
         description={`Custom AI that automates the repetitive work in your business: documents, email, admin, data entry, reporting and phones. We estimate basic automation saves a typical small business ${AI_SAVING_LABEL} a year. Book an AI consultation (${AI_CONSULTATION_PRICE}), on-site in ${AI_CONSULTATION_AREA} or virtual.`}
         url={AI_SERVICES_PATH}
         jsonLd={[
@@ -87,7 +89,7 @@ const AiServicesPage: React.FC = () => {
         <span className="giveaway-eyebrow">
           <span className="ai-new-badge">New</span> AI Services
         </span>
-        <h1>Custom AI That Does the Busywork</h1>
+        <h1>AI Automation That Does the Busywork</h1>
         <p>{AI_TAGLINE}</p>
 
         <div className="giveaway-header-cta">
@@ -180,6 +182,17 @@ const AiServicesPage: React.FC = () => {
         </section>
 
         <section className="service-benefits">
+          <h2>AI We Have Built</h2>
+          <div className="service-detail-content">
+            <p>
+              We don't just advise on AI. We build it into real products, and these are running
+              today.
+            </p>
+          </div>
+          <AiProjects />
+        </section>
+
+        <section className="service-benefits">
           <h2>How It Works</h2>
           <ol className="giveaway-timeline">
             {AI_PROCESS.map((step, index) => (
@@ -206,6 +219,10 @@ const AiServicesPage: React.FC = () => {
               afterwards is quoted separately.
             </p>
             <p className="ai-payment-note">{AI_CONSULTATION_PAYMENT_NOTE}</p>
+            <p>
+              Based in South Wales? Read more about our{' '}
+              <Link to={AI_CARDIFF_PATH}>AI consultant service in Cardiff and South Wales</Link>.
+            </p>
             <p className="ai-includes-heading">What's included</p>
             <ul className="benefits-list">
               {AI_CONSULTATION_INCLUDES.map((item) => (

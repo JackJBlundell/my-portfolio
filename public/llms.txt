@@ -1,0 +1,23 @@
+# Blundell Technologies
+
+> Blundell Technologies is a software development company based in Cardiff, Wales. We build custom software, web applications, iOS and Android apps, and AI automation for businesses across the UK, and offer paid AI consultations on site across South Wales or virtually.
+
+## AI services
+
+- [AI Automation Services](https://blundell-labs.com/ai-services): Custom AI that automates repetitive business tasks: documents and email, AI assistants, admin and operations, data entry and syncing, reporting, and voice and phone handling. We estimate basic automation saves a typical small business £26,000 a year (around 20 hours of admin a week at £25 an hour).
+- [AI Consultant Cardiff & South Wales](https://blundell-labs.com/ai-consultant-cardiff): AI consultations for £299.99 + VAT, paid upfront by invoice. On-site anywhere in South Wales (Cardiff, Newport, Swansea, Caerphilly, Bridgend and surrounding areas) or as a virtual session elsewhere in the UK. Includes full written documentation of every option to save money and implement AI, with estimated savings for each.
+- [AI & Machine Learning Development](https://blundell-labs.com/services/ai-machine-learning): Building AI features into apps and products using OpenAI, Anthropic Claude and Google Gemini.
+
+## AI case studies
+
+- [Safentia](https://blundell-labs.com/projects/safentia): Fire risk assessment platform for Firerite (UK) Limited in Caerphilly, with AI-drafted assessor narratives using OpenAI.
+- [4kMatch](https://blundell-labs.com/projects/4kmatch): AI football design platform generating 4K player cards with Google Gemini.
+- [BetBlock](https://blundell-labs.com/projects/betblock): Gambling recovery app with an AI-powered support chatbot.
+- [Alzheimers Smart Speaker](https://blundell-labs.com/projects/alzheimers-smart-speaker): Voice AI prototype supporting people living with dementia.
+
+## Other services
+
+- [All services](https://blundell-labs.com/services)
+- [App Developers Cardiff](https://blundell-labs.com/app-development-cardiff)
+- [Projects](https://blundell-labs.com/projects)
+- [Contact](https://blundell-labs.com/contact)

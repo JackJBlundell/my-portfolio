@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "reactSnap": {
-    "include": ["/", "/ai-services", "/stats-irl-privacy-policy", "/stats-irl-delete"],
+    "include": ["/", "/ai-services", "/ai-consultant-cardiff", "/stats-irl-privacy-policy", "/stats-irl-delete"],
     "puppeteerArgs": ["--no-sandbox", "--disable-setuid-sandbox"],
     "puppeteerExecutablePath": "/opt/google/chrome/google-chrome"
   },

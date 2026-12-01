@@ -80,7 +80,7 @@ export const services: Service[] = [
     shortDescription:
       'Intelligent solutions powered by artificial intelligence — from conversational AI and automation to predictive analytics and computer vision.',
     longDescription:
-      'Artificial intelligence is transforming how businesses operate, compete, and serve their customers. At Blundell Technologies, we help organisations harness the power of AI and machine learning to automate processes, extract insights from data, and build intelligent products.\n\nOur AI capabilities span conversational AI and chatbots, natural language processing, predictive analytics, recommendation engines, computer vision, and process automation. We work with leading AI platforms including OpenAI, and open-source frameworks like TensorFlow and PyTorch to deliver solutions that are both powerful and practical.\n\nWhether you want to add AI-powered features to an existing product, build an intelligent automation pipeline, or develop a standalone AI application, we bring the technical expertise and pragmatic approach needed to deliver real business value — not just proof-of-concept demos.',
+      'Artificial intelligence is transforming how businesses operate, compete, and serve their customers. At Blundell Technologies, we help organisations harness the power of AI and machine learning to automate processes, extract insights from data, and build intelligent products.\n\nOur AI capabilities span conversational AI and chatbots, natural language processing, predictive analytics, recommendation engines, computer vision, and process automation. We work with leading AI models including OpenAI, Anthropic Claude and Google Gemini, and open-source frameworks like TensorFlow and PyTorch to deliver solutions that are both powerful and practical.\n\nWhether you want to add AI-powered features to an existing product, build an intelligent automation pipeline, or develop a standalone AI application, we bring the technical expertise and pragmatic approach needed to deliver real business value — not just proof-of-concept demos.',
     icon: 'Brain',
     benefits: [
       'Conversational AI and intelligent chatbot development',
@@ -90,7 +90,7 @@ export const services: Service[] = [
       'Integration with existing systems and workflows',
       'Ongoing model training and performance optimisation',
     ],
-    technologies: ['Python', 'OpenAI', 'TensorFlow', 'PyTorch', 'LangChain', 'PostgreSQL'],
+    technologies: ['Python', 'OpenAI', 'Claude', 'Google Gemini', 'TensorFlow', 'PyTorch', 'LangChain', 'PostgreSQL'],
     seoTitle: 'AI Software Development Company UK',
     seoDescription:
       'Practical AI for your product: LLM features, automation and machine learning built into web and mobile apps by a UK software team.',

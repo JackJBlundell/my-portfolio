@@ -21,10 +21,10 @@ const LOGO_URL = `${SITE_URL}/img/brand/logo-on-light.png`;
 // Rejects characters that could break out of the mailto: links and HTML attributes below
 const EMAIL_PATTERN = /^[^\s@<>"'()]+@[^\s@<>"'()]+\.[^\s@<>"'()]+$/;
 
-// Entries close at 23:59 UK time on 30 November 2026 (GMT, so UTC). Keep in step with src/data/giveaway.ts.
-const GIVEAWAY_CLOSES_AT = Date.parse('2026-11-30T23:59:59Z');
-const GIVEAWAY_CLOSING_LABEL = '30 November 2026';
-const GIVEAWAY_WINNER_LABEL = '18 December 2026';
+// Entries close at 23:59 UK time on 14 December 2026 (GMT, so UTC). Keep in step with src/data/giveaway.ts.
+const GIVEAWAY_CLOSES_AT = Date.parse('2026-12-14T23:59:59Z');
+const GIVEAWAY_CLOSING_LABEL = '14 December 2026';
+const GIVEAWAY_WINNER_LABEL = '1 January 2027';
 const MAX_LENGTHS = {
   name: 100,
   email: 200,
@@ -254,7 +254,7 @@ function giveawayConfirmationEmail(fields) {
   const firstName = singleLine(fields.name.split(' ')[0]);
   const steps = [
     ['Entries close', `The giveaway closes at 23:59 UK time on ${GIVEAWAY_CLOSING_LABEL}.`],
-    ['We read every entry', 'We invite a shortlist to a video call in early December to talk through their idea.'],
+    ['We read every entry', 'We invite a shortlist to a video call between 15 and 21 December to talk through their idea.'],
     ['We announce the winner', `We email the winner by ${GIVEAWAY_WINNER_LABEL}, then announce them on our website.`],
   ];
 

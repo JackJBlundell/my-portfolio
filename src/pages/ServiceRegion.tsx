@@ -4,6 +4,7 @@ import { Check } from 'lucide-react';
 import { getServiceBySlug } from '../data/services';
 import { getRegionBySlug, regions } from '../data/regions';
 import SEO from '../components/SEO';
+import { AI_CARDIFF_PATH } from '../data/aiServices';
 import { absoluteUrl, breadcrumbList, ORGANIZATION_ID } from '../utils/seo';
 
 const ServiceRegion: React.FC = () => {
@@ -18,9 +19,9 @@ const ServiceRegion: React.FC = () => {
     return <Navigate to="/services" replace />;
   }
 
-  // Cardiff has its own landing page; other city pages stay up for visitors but out of search results
+  // Cardiff has its own landing pages; other city pages stay up for visitors but out of search results
   if (region.slug === 'cardiff') {
-    return <Navigate to="/app-development-cardiff" replace />;
+    return <Navigate to={service.slug === 'ai-machine-learning' ? AI_CARDIFF_PATH : '/app-development-cardiff'} replace />;
   }
 
   const otherRegions = regions.filter((r) => r.slug !== region.slug);

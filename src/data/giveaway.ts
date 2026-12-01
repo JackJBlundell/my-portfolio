@@ -15,11 +15,11 @@ export const PRIZE_VALUE = '£25,000';
 export const GIVEAWAY_TAGLINE =
   `We design and build the technology behind one Welsh startup, worth up to ${PRIZE_VALUE}: the app, the web app, the backend, and everything that has to work for real users to turn up.`;
 
-// 23:59 UK time on 30 November 2026. The UK is on GMT in November, so this is also UTC.
-export const ENTRIES_CLOSE_AT = '2026-11-30T23:59:59Z';
-export const CLOSING_DATE_LABEL = '30 November 2026';
-export const CLOSING_DATE_SHORT_LABEL = '30 Nov';
-export const WINNER_ANNOUNCED_LABEL = '18 December 2026';
+// 23:59 UK time on 14 December 2026. The UK is on GMT in December, so this is also UTC.
+export const ENTRIES_CLOSE_AT = '2026-12-14T23:59:59Z';
+export const CLOSING_DATE_LABEL = '14 December 2026';
+export const CLOSING_DATE_SHORT_LABEL = '14 Dec';
+export const WINNER_ANNOUNCED_LABEL = '1 January 2027';
 
 export const isGiveawayOpen = (now: number = Date.now()): boolean =>
   now <= Date.parse(ENTRIES_CLOSE_AT);
@@ -233,7 +233,7 @@ export const JUDGING_CRITERIA = [
 export const TIMELINE = [
   { when: 'Now', title: 'Entries open', text: 'Tell us about your startup and what you want built.' },
   { when: CLOSING_DATE_LABEL, title: 'Entries close', text: 'The form closes at 23:59 UK time.' },
-  { when: 'Early December', title: 'Shortlist calls', text: 'We invite a shortlist to a video call to talk through their idea.' },
+  { when: '15–21 December', title: 'Shortlist calls', text: 'We invite a shortlist to a video call to talk through their idea.' },
   { when: `By ${WINNER_ANNOUNCED_LABEL}`, title: 'Winner announced', text: 'We email the winner, then announce them here and on our social channels.' },
   { when: 'Early 2027', title: 'The build begins', text: 'We agree the scope together, then design, build and launch it.' },
 ];

@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useParams, useNavigate, Link } from 'react-router-dom';
 import { ChevronLeft, ChevronRight, Grid, Check } from 'lucide-react';
 import projectsData from '../data/projects.json';
+import { AI_SERVICES_PATH } from '../data/aiServices';
 import SEO from '../components/SEO';
 import { getTechIcon } from '../utils/iconMapping';
 import { absoluteUrl, breadcrumbList, ORGANIZATION_ID } from '../utils/seo';
@@ -217,6 +218,15 @@ const ProjectDetail: React.FC = () => {
           ))}
         </div>
       </div>
+
+      {project.categories.includes('AI') && (
+        <div className="project-ai-callout">
+          <p>
+            Want AI like this working in your business? See our{' '}
+            <Link to={AI_SERVICES_PATH}>AI automation services</Link>.
+          </p>
+        </div>
+      )}
 
       {/* Bottom Navigation */}
       <div className="project-nav">

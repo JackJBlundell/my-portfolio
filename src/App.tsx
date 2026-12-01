@@ -22,6 +22,7 @@ import ContactPage from './pages/ContactPage';
 import AppDevelopmentCardiff from './pages/AppDevelopmentCardiff';
 import GiveawayPage from './pages/GiveawayPage';
 import AiServicesPage from './pages/AiServicesPage';
+import AiConsultantCardiff from './pages/AiConsultantCardiff';
 import EagleOnlyPage from './pages/eagleonly/EagleOnlyPage';
 import EagleOnlyFeatures from './pages/eagleonly/EagleOnlyFeatures';
 import EagleOnlyOpenTee from './pages/eagleonly/EagleOnlyOpenTee';
@@ -29,7 +30,7 @@ import EagleOnlyPricing from './pages/eagleonly/EagleOnlyPricing';
 import EagleOnlySwitching from './pages/eagleonly/EagleOnlySwitching';
 import IrlStatsPrivacy from './pages/irlstats/IrlStatsPrivacy';
 import IrlStatsDelete from './pages/irlstats/IrlStatsDelete';
-import { AI_SERVICES_PATH } from './data/aiServices';
+import { AI_CARDIFF_PATH, AI_SERVICES_PATH } from './data/aiServices';
 import { IRL_STATS_DELETE_PATH, IRL_STATS_PATHS, IRL_STATS_PRIVACY_PATH } from './data/irlstats';
 import Footer from './components/Footer';
 import Logo from './components/Logo';
@@ -191,6 +192,7 @@ function AppContent() {
         <Route path="/app-development-cardiff" element={<AppDevelopmentCardiff />} />
         <Route path="/giveaway" element={<GiveawayPage />} />
         <Route path={AI_SERVICES_PATH} element={<AiServicesPage />} />
+        <Route path={AI_CARDIFF_PATH} element={<AiConsultantCardiff />} />
         {/* EagleOnly, our own platform for golf clubs */}
         <Route path="/eagleonly" element={<EagleOnlyPage />} />
         <Route path="/eagleonly/features" element={<EagleOnlyFeatures />} />

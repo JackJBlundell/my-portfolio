@@ -4,6 +4,7 @@ import { ArrowRight, Check } from 'lucide-react';
 import projectsData from '../data/projects.json';
 import { services } from '../data/services';
 import SEO from '../components/SEO';
+import { AI_CARDIFF_PATH } from '../data/aiServices';
 import { absoluteUrl, breadcrumbList, ORGANIZATION_ID } from '../utils/seo';
 
 const PAGE_PATH = '/app-development-cardiff';
@@ -40,7 +41,7 @@ const FAQS = [
   {
     question: 'How much does it cost to build an app in Cardiff?',
     answer:
-      'It depends on what the app needs to do: the number of screens and user roles, whether it needs a web dashboard or customer portal, integrations with systems you already use, and whether it must work offline. After a free consultation we give you a clear, itemised quote, usually within 24 hours, so you know the cost before any work starts.',
+      'It depends on what the app needs to do: the number of screens and user roles, whether it needs a web dashboard or customer portal, integrations with systems you already use, and whether it must work offline. After an initial conversation we give you a clear, itemised quote, usually within 24 hours, so you know the cost before any work starts.',
   },
   {
     question: 'How long does it take to build an app?',
@@ -207,7 +208,9 @@ const AppDevelopmentCardiff: React.FC = () => {
             <p>
               Not every project is an app. As a Cardiff software development company we also
               build web applications, customer portals, admin dashboards and custom internal
-              tools, and we add practical AI features where they save your team time.
+              tools, and we add practical AI features where they save your team time. Looking to
+              automate tasks in your business? See our{' '}
+              <Link to={AI_CARDIFF_PATH}>AI consultant service in Cardiff</Link>.
             </p>
           </div>
           <div className="region-links-grid">

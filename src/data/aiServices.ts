@@ -2,6 +2,45 @@
 // contact form (see AI_CONSULTATION_CONTACT_PATH), which sends them through backend/contact-form.
 
 export const AI_SERVICES_PATH = '/ai-services';
+// Local landing page for "AI consultant Cardiff / South Wales" searches, where we visit on site
+export const AI_CARDIFF_PATH = '/ai-consultant-cardiff';
+
+// Where on-site consultations are offered; listed on the Cardiff page and in its structured data
+export const AI_VISIT_TOWNS = [
+  'Cardiff',
+  'Newport',
+  'Swansea',
+  'Caerphilly',
+  'Bridgend',
+  'Pontypridd',
+  'Barry',
+  'Penarth',
+  'Cwmbran',
+];
+
+// AI we have shipped in real products, shown as proof on the AI pages (slugs from projects.json)
+export const AI_PROJECTS = [
+  {
+    slug: 'safentia',
+    label: 'AI report drafting',
+    text: 'Fire risk assessors record their findings and the platform drafts the written narrative with OpenAI, ready to edit. Built for Firerite in Caerphilly.',
+  },
+  {
+    slug: '4kmatch',
+    label: 'AI image generation',
+    text: 'Phone photos become 4K football player cards and matchday graphics, generated with Google Gemini and checked with Google Cloud Vision.',
+  },
+  {
+    slug: 'betblock',
+    label: 'AI support chatbot',
+    text: 'A gambling recovery app with an AI-powered support chatbot alongside progress tracking and financial awareness tools.',
+  },
+  {
+    slug: 'alzheimers-smart-speaker',
+    label: 'Voice AI',
+    text: 'A smart speaker prototype that holds check-in conversations, gives reminders and raises SOS alerts for people living with dementia.',
+  },
+];
 
 // Our estimate of what basic automation saves a typical small business, from doing it in our own
 // business. Keep the wording an estimate. Every figure on the page is worked out from these numbers.
