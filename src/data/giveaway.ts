@@ -15,6 +15,10 @@ export const PRIZE_VALUE = '£25,000';
 export const GIVEAWAY_TAGLINE =
   `We design and build the technology behind one Welsh startup, worth up to ${PRIZE_VALUE}: the app, the web app, the backend, and everything that has to work for real users to turn up.`;
 
+// Stated word for word on the page so nobody mistakes the prize for a cash grant or kit budget
+export const NO_FUNDING_STATEMENT =
+  'The prize is our design and development work, not money. It does not include any monetary funding, or funding for hardware.';
+
 // 23:59 UK time on 14 December 2026. The UK is on GMT in December, so this is also UTC.
 export const ENTRIES_CLOSE_AT = '2026-12-14T23:59:59Z';
 export const CLOSING_DATE_LABEL = '14 December 2026';
@@ -190,6 +194,7 @@ export const SCOPE_STEPS = [
 
 // What the prize does not stretch to. Stated plainly so nobody finds out after they have won.
 export const NOT_INCLUDED = [
+  'Any monetary funding, or funding for hardware. There is no cash, investment or grant, and we do not buy phones, computers, devices or equipment for the winner.',
   'Running costs: hosting, domain names, Apple and Google developer accounts, paid APIs and third-party subscriptions. We set these up in accounts you own, and you pay for what you use.',
   'Ad spend and paid media. We will build the landing pages and the tracking, but the budget is yours.',
   'Maintenance, support and new features once the agreed scope is delivered. We are happy to quote for that separately, and you are under no obligation to use us.',
@@ -326,6 +331,7 @@ export const GIVEAWAY_TERMS = [
   `The prize is the design, development and launch of one product by Blundell Technologies, valued at up to ${PRIZE_VALUE} at our standard rates. It may include mobile apps, wearable and tablet apps, web apps and websites, backend and server functions, authentication and security, notifications, SEO and marketing setup, AI features, third-party integrations, and the hosting, deployment and monitoring these require.`,
   `The prize is a value of our time, not a fixed list of features. The scope of the work will be agreed with the winner in writing before work starts, and we will build as much of that scope as the ${PRIZE_VALUE} value covers, prioritising the features agreed as essential. Work outside the agreed scope is not included.`,
   'The prize does not include third-party running costs such as hosting, domain names, Apple and Google developer accounts, paid APIs and other paid third-party services, which the winner pays directly. It also excludes advertising spend, hardware and firmware, licensing, certification and regulatory approval, legal and accounting work, content such as copy, photography and video, and maintenance, support or new features after the agreed scope is delivered.',
+  'The prize is design and development work only. It does not include any monetary funding, investment or grant, or funding for hardware or equipment.',
   'The prize has no cash alternative, cannot be transferred, and any value not used within the agreed scope cannot be exchanged or carried over.',
   'Entries will be judged by the Blundell Technologies team on the originality of the idea, its potential impact, its potential for success, and whether a focused first release can be delivered within the prize value. Shortlisted entrants may be invited to a video call. Our decision is final.',
   `The winner will be contacted by email by ${WINNER_ANNOUNCED_LABEL}. If the winner does not respond within 14 days, or does not meet these terms, we may choose another entrant.`,

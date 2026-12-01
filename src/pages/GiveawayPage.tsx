@@ -16,6 +16,7 @@ import {
   GIVEAWAY_TERMS,
   JUDGING_CRITERIA,
   NOT_INCLUDED,
+  NO_FUNDING_STATEMENT,
   PLATFORM_OPTIONS,
   PRIZE_INCLUDES,
   PRIZE_VALUE,
@@ -135,6 +136,9 @@ const GiveawayPage: React.FC = () => {
         </span>
         <h1>{GIVEAWAY_NAME}</h1>
         <p>{GIVEAWAY_TAGLINE}</p>
+        <p>
+          <strong>{NO_FUNDING_STATEMENT}</strong>
+        </p>
 
         <div className="giveaway-header-cta">
           {entriesOpen && (
